@@ -1,0 +1,35 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f6f4eb;color:#103f38;font:16px "Segoe UI",sans-serif}
+main {width:min(920px,92%);margin:5vh auto}
+header, label, footer {display:flex;justify-content:space-between;align-items:center}
+header {margin-bottom:30px;font-size:12px;letter-spacing:2px;font-weight:700}
+strong {font-size:27px;letter-spacing:-1px}
+section {display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;background:white;box-shadow:0 14px 45px #103f3812}
+form, article div {padding:clamp(22px,4vw,46px)}
+h1 {margin:0;font-size:34px;letter-spacing:-1px}
+p {color:#526962;line-height:1.5;margin:10px 0 28px}
+label {font-weight:600;margin:16px 0 4px;gap:6px}
+label span {background:#f6f7f3;border:1px solid #c8d4cd;padding:12px;border-radius:10px;width:47%;display:flex;font-size:14px;color:#526962;align-items:center}
+input {width:100%;min-width:0;font:bold 18px "Segoe UI";color:#103f38;background:transparent;border:none;outline:none}
+input:focus-visible {outline:2px solid #397467;outline-offset:5px;border-radius:4px}
+input[aria-invalid="true"] {outline:2px solid #ce5a39;outline-offset:5px;border-radius:4px}
+label span:has(input[aria-invalid="true"]) {border-color:#ce5a39}
+.field-error {display:block;min-height:18px;margin:0 0 8px auto;width:47%;color:#a43c26;font-size:12px}
+label b {font-weight:600;white-space:nowrap}
+button {border:none;background:none;color:#176654;font:bold 15px "Segoe UI";cursor:pointer;padding:10px 0}
+button:hover {text-decoration:underline}
+button:focus-visible {outline:3px solid #397467;outline-offset:4px;border-radius:4px}
+article {background:#103f38;color:white}
+svg {display:block;width:100%}
+article div {padding-top:20px}
+output {display:block;font-size:clamp(32px,5vw,54px);font-weight:700;color:#ffe1a9;overflow-wrap:anywhere}
+article p {color:#c4dcd4;margin:2px 0 24px}
+footer {border-top:1px solid #ffffff36;padding:14px 0;gap:8px;overflow-wrap:anywhere}
+@media(max-width:760px){
+  main{width:min(480px,94%);margin:24px auto}
+  section{grid-template-columns:1fr}
+  header{font-size:10px;letter-spacing:1px}
+  label{align-items:flex-start;flex-direction:column}
+  label span{width:100%}
+  .field-error{width:100%;margin:0}
+}

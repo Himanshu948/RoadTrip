@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roadtrip • Fuel calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header><strong><span aria-hidden="true">↗</span> Roadtrip</strong><span>FUEL CALCULATOR</span></header>
+  <section>
+    <form novalidate>
+      <h1>Plan your drive</h1>
+      <p>Enter the full distance, including any return trip.</p>
+      <label for="distance">Trip distance <span><input id="distance" type="number" required min="0.01" step="any" value="360" aria-describedby="distance-error"><b aria-hidden="true">km</b></span></label>
+      <small class="field-error" id="distance-error"></small>
+      <label for="mileage">Fuel economy <span><input id="mileage" type="number" required min="0.01" step="any" value="18" aria-describedby="mileage-error"><b aria-hidden="true">km/L</b></span></label>
+      <small class="field-error" id="mileage-error"></small>
+      <label for="price">Fuel price <span><input id="price" type="number" required min="0.01" step="any" value="102" aria-describedby="price-error"><b aria-hidden="true">₹/L</b></span></label>
+      <small class="field-error" id="price-error"></small>
+      <label for="people">Travellers <span><input id="people" type="number" required min="1" step="1" value="4" aria-describedby="people-error"><b aria-hidden="true">people</b></span></label>
+      <small class="field-error" id="people-error"></small>
+      <button type="reset">↺ &nbsp; Reset example</button>
+    </form>
+    <article aria-live="polite">
+      <svg viewBox="0 0 440 200" aria-hidden="true">
+        <path fill="#f6d6a1" d="M0 0H440V200H0Z"/>
+        <circle fill="#ed663e" cx="285" cy="86" r="59"/>
+        <path fill="#ca8151" d="M0 116L85 53 126 84 166 68 245 116 380 66 440 87V200H0Z"/>
+        <path fill="#397467" d="M0 75Q80 90 158 123T440 78V200H0Z"/>
+        <path fill="#103f38" d="M0 114Q124 163 254 132T440 125V200H0Z"/>
+        <path fill="#ffeabe" d="M244 126C340 134 62 153 280 200H128C30 148 308 139 244 126"/>
+        <path stroke="#c87949" fill="none" stroke-width="3" stroke-dasharray="14 10" d="M205 202Q75 163 226 141"/>
+        <g fill="#103f38" id="pine"><path d="M46 50L27 92H36L19 126H42V149H50V126H73L56 92H65Z"/></g>
+        <use href="#pine" transform="translate(52 49) scale(.7)"/>
+        <use href="#pine" transform="translate(340 -13) scale(1.1)"/>
+      </svg>
+      <div>Cost per person<output id="share"></output>
+      <p id="note"></p>
+      <footer>Fuel needed <b id="fuel"></b></footer>
+      <footer>Total fuel cost <b id="total"></b></footer></div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
